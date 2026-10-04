@@ -1,1 +1,1 @@
-[Decision][https://github.com/CarmenOrmeno/ISO26-ISO2-Grupo/blob/develop/PRUEBA.md]
+[Decision](https://github.com/CarmenOrmeno/ISO26-ISO2-Grupo/blob/develop/PRUEBA.md)
