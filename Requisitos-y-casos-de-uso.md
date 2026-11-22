@@ -71,8 +71,8 @@ de la arquitectura), después los que dependen de ellos, y al final consultas y 
 | 17 | CU17 | Gestionar roles y permisos | Construcción | Media | [CU17](CU17) |
 | 18 | CU18 | Auditar accesos | Construcción | Media | [CU18](CU18) |
 | 19 | CU19 | Integrar sistemas hospitalarios | Construcción | Alta | [CU19](CU19) |
-| 20 | CU20 | Consultar estadísticas del médico | Construcción | Media | _pendiente_ |
-| 21 | CU21 | Generar informes operativos | Construcción | Media | _pendiente_ |
+| 20 | CU20 | Consultar estadísticas del médico | Construcción | Media | [CU20](CU20) |
+| 21 | CU21 | Generar informes operativos | Construcción | Media | [CU21](CU21) |
 | 22 | CU22 | Generar estadísticas globales | Construcción | Baja | _pendiente_ |
 
 ### 🧺 Agrupación en iteraciones de Construcción (D-016)
