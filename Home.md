@@ -34,6 +34,7 @@
 | 🔀 | [Plan de gestión de configuración](Plan-de-gestion-de-configuracion) | Git Flow, versiones, responsables, CI |
 | 🛡️ | [Plan de calidad](Plan-de-calidad) | Características ISO 25010 priorizadas y cómo se controlan |
 | 🧪 | [Plan de pruebas](Plan-de-pruebas) | Diseño de casos de prueba y resultados de Surefire y JaCoCo |
+| 📘 | [Manual de usuario y de despliegue](Manual-de-usuario) | Instalación, MySQL, uso de la ventana, perfiles, recorrido guiado y problemas frecuentes |
 | ⚖️ | [Decisiones](Decisiones) | Registro de decisiones del proyecto (D-001 … D-020) |
 | 🪞 | [Autoevaluación y experiencia](Autoevaluacion-y-experiencia) | Una por persona (obligatoria) |
 

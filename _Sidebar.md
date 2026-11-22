@@ -15,6 +15,9 @@
 **🏛️ Diseño**
 - [🏛️ Arquitectura](Arquitectura)
 
+**📘 Uso**
+- [📘 Manual de usuario y de despliegue](Manual-de-usuario)
+
 **🛠️ Procesos**
 - [🔀 Gestión de configuración](Plan-de-gestion-de-configuracion)
 - [🛡️ Plan de calidad](Plan-de-calidad)
