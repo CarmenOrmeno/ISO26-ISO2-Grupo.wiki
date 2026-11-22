@@ -64,7 +64,7 @@ de la arquitectura), después los que dependen de ellos, y al final consultas y 
 | 10 | CU10 | Prescribir seguimiento | Construcción | Alta | [CU10](CU10) |
 | 11 | CU11 | Gestionar listas de espera | Construcción | Media | [CU11](CU11) |
 | 12 | CU12 | Notificar y recordar | Construcción | Media | [CU12](CU12) |
-| 13 | CU13 | Consultar historial | Construcción | Baja | _pendiente_ |
+| 13 | CU13 | Consultar historial | Construcción | Baja | [CU13](CU13) |
 | 14 | CU14 | Consultar estado de solicitudes y agendas | Construcción | Baja | [CU14](CU14) |
 | 15 | CU15 | Comunicar incidencias y encuestas | Construcción | Baja | _pendiente_ |
 | 16 | CU16 | Consultar seguimientos | Construcción | Baja | [CU16](CU16) |
