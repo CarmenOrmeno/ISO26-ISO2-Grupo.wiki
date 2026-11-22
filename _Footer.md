@@ -1,0 +1,1 @@
+🏥 **Radiodiagnóstico SESCAM** · Ingeniería del Software II · UCLM 2026/27 · Generada desde [`docs/wiki`](https://github.com/CarmenOrmeno/ISO26-ISO2-Grupo/tree/develop/docs/wiki) en `develop`: los cambios se hacen allí, no en esta wiki.
