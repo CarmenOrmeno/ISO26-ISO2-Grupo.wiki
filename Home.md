@@ -51,8 +51,8 @@
 |---|---|:---:|:---:|
 | 🧱 Elaboración | [CU01](CU01) · [CU02](CU02) · [CU05](CU05) · [CU06](CU06) | ✅ | ✅ |
 | 🧱 Elaboración | [CU03](CU03) · [CU04](CU04) | ✅ | ⏳ |
-| 🔨 Construcción | [CU07](CU07) · [CU08](CU08) · [CU09](CU09) · [CU10](CU10) · [CU11](CU11) · [CU12](CU12) · [CU13](CU13) · [CU14](CU14) · [CU16](CU16) | ✅ | ⏳ |
-| 🔨 Construcción | CU15 · CU17 · CU18 · CU19 · CU20 · CU21 · CU22 | ⏳ | ⏳ |
+| 🔨 Construcción | [CU07](CU07) · [CU08](CU08) · [CU09](CU09) · [CU10](CU10) · [CU11](CU11) · [CU12](CU12) · [CU13](CU13) · [CU14](CU14) · [CU15](CU15) · [CU16](CU16) | ✅ | ⏳ |
+| 🔨 Construcción | CU17 · CU18 · CU19 · CU20 · CU21 · CU22 | ⏳ | ⏳ |
 
 ✅ terminado · 🚧 en curso · ⏳ pendiente — el detalle de cada CU está en su
 [issue](https://github.com/CarmenOrmeno/ISO26-ISO2-Grupo/issues?q=label%3A%22caso+de+uso%22) y en el
